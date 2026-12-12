@@ -1,0 +1,7 @@
+SOCRadar false-positive ownership verification
+Domain: tyofthestars11-lab.github.io
+Owner: Tyree Jones / tyofthestarz
+GitHub: https://github.com/tyofthestars11-lab
+Contact: tyofthestars11@gmail.com
+Ticket: 195808
+Purpose: Wallet connect adds Cookie Chain seals. Costs COOK/cookies to send seals from manifestos/work to Cookie Chain so no one steals the work. Memo-only anchors. No transfer instruction. No token approval instruction. No seed/private key/password request.
