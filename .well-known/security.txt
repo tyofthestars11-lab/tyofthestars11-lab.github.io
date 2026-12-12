@@ -1,2 +1,5 @@
-Contact: https://github.com/tyofthestars11-lab
+Contact: mailto:tyofthestars11@gmail.com
+Expires: 2027-12-12T00:00:00.000Z
 Preferred-Languages: en
+Canonical: https://tyofthestars11-lab.github.io/.well-known/security.txt
+Policy: Tyree Jones / tyofthestarz Source Code Authority. Public GitHub work is not nefarious. Phi Ledger wallet connect adds Cookie Chain seals, costs COOK to send manifesto/work seals so no one steals the work. Memo-only anchors, 398 of 398 seals in 8 transactions. No transfer instruction, no token approval instruction, no seed/private key/password request. Eudaimonia Phi Harmony interactive AI-Human synergy. Report false positives to contact.
