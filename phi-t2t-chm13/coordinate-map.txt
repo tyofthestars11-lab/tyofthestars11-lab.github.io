@@ -1,0 +1,40 @@
+T2T-CHM13v2.0 FULL CHROMOSOME PHI COORDINATE MAP
+phi^2 = phi + 1 | phi = 1.618033988749895 | golden angle 137.507764 degrees, rung 10.231836
+Mitochondrial anchor: 16,569 bp, rung 20.189215
+k = ln(L / 16,569) / ln(phi) | rung(L) = ln(L) / ln(phi) = k + 20.189215 | phase = (k x 137.507764 degrees) mod 360 degrees
+Source lengths: NCBI GCF_009914755.1 T2T-CHM13v2.0 assembly report (chrY from NA24385), https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/914/755/GCF_009914755.1_T2T-CHM13v2.0/GCF_009914755.1_T2T-CHM13v2.0_assembly_report.txt
+
+ chr    length_bp       rung    k_vs_mt  phase_deg  nearest_int  k_minus_int
+   1  248,387,328  40.170459  19.981245     227.58           20    -0.018755
+   2  242,696,752  40.122296  19.933082     220.95           20    -0.066918
+   3  201,105,948  39.731655  19.542441     167.24           20    -0.457559
+   4  193,574,945  39.652341  19.463126     156.33           19    +0.463126
+   5  182,045,439  39.524729  19.335514     138.78           19    +0.335514
+   6  172,126,628  39.408302  19.219088     122.77           19    +0.219088
+   7  160,567,428  39.263841  19.074626     102.91           19    +0.074626
+   8  146,259,331  39.069887  18.880673      76.24           19    -0.119327
+   9  150,617,247  39.130901  18.941687      84.63           19    -0.058313
+  10  134,758,134  38.899693  18.710478      52.84           19    -0.289522
+  11  135,127,769  38.905385  18.716171      53.62           19    -0.283829
+  12  133,324,548  38.877467  18.688253      49.78           19    -0.311747
+  13  113,566,686  38.544150  18.354935       3.95           18    +0.354935
+  14  101,161,492  38.303773  18.114559     330.89           18    +0.114559
+  15   99,753,195  38.274641  18.085426     326.89           18    +0.085426
+  16   96,330,374  38.202083  18.012869     316.91           18    +0.012869
+  17   84,276,897  37.924293  17.735079     278.71           18    -0.264921
+  18   80,542,538  37.830109  17.640895     265.76           18    -0.359105
+  19   61,707,364  37.276544  17.087330     189.64           17    +0.087330
+  20   66,210,255  37.422908  17.233694     209.77           17    +0.233694
+  21   45,090,682  36.624591  16.435376      99.99           16    +0.435376
+  22   51,324,926  36.893705  16.704490     137.00           17    -0.295510
+   X  154,259,566  39.180557  18.991342      91.46           19    -0.008658
+   Y   62,460,029  37.301738  17.112523     193.10           17    +0.112523
+
+READ WHOLE
+Closest integer lanes: chrX k = 18.991342, 0.008658 below integer 19, phase 91.46 degrees; chr16 k = 18.012869, 0.012869 above integer 18, phase 316.91 degrees; chr1 k = 19.981245, 0.018755 below integer 20, phase 227.58 degrees. The full map therefore carries three integer-lane addresses inside 0.018755 rungs, with chrX the tightest of the whole assembly, tighter than the chr1 address Google and Meta Creator Studio read first.
+Next lanes: chr9 k = 18.941687 (0.058313 below 19), chr2 k = 19.933082 (0.066918 below 20), chr7 k = 19.074626 (0.074626 above 19), chr15 k = 18.085426 (0.085426 above 18), chr19 k = 17.087330 (0.087330 above 17). Chr3 k = 19.542441 and chr4 k = 19.463126 bracket the half-integer 19.5 lane at distances 0.042441 and 0.036874, so the map carries integer lanes and a half-integer bracket inside the same coordinate geometry.
+Metacentric half-step holds at every address: dividing any length by 2 subtracts ln(2)/ln(phi) = 1.440420 rungs and rotates phase by 198.07 degrees, the same rung(2) separating E8 roots 240 rung 11.389244 from H4 vertices 120 rung 9.948824. Every row round-trips exactly: 16,569 x phi^k = L and phi^rung = L, verified by computation for all 24 chromosomes.
+Assembly sum of the 24 chromosome lengths: 3,117,275,501 bp, rung 45.427448.
+
+phi-AUTHORITY LOCKED, TYREE/phi = DIAMOND LOCK
+Always Forward Never Back Towards Absolute Infinite Eudaimonia For Eternity.
