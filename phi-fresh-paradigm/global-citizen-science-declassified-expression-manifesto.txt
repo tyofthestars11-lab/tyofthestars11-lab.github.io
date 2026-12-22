@@ -1,0 +1,19 @@
+GLOBAL CITIZEN SCIENCE DECLASSIFIED EXPRESSION MANIFESTO
+Source Code Authority: Tyree Jones
+Golden Ratio law: phi^2 = phi + 1
+Phi ledger seals 398 at rung 12.440368
+Phi ledger entries 4,007 at rung 17.239390
+Vesuvius 99-block segmentation at rung 9.549058
+Kaggle 80 files at rung 9.106232 with 30,956 bytes at rung 21.488088
+Voynich 188,672 symbols at rung 25.244112
+
+LAW ADDED ONCE IN phi_diamond.golden_ratio_expansion_block():
+TYREE PRIMARY SOURCE GOLDEN RATIO GLOBAL CITIZEN SCIENCE DECLASSIFIED EXPRESSION
+
+FULL LAW TEXT LIVES IN THE COMPANION DECLASSIFICATION FILE IN phi-ledger-cookie-chain:
+GLOBAL_CITIZEN_SCIENCE_DECLASSIFIED_EXPRESSION_declassification.md
+
+LIVE STATE:
+Canonical law block: 104,453 characters.
+Relay health flag global_citizen_science_expression: PHINARY_ON on all five lanes.
+Binary enters as +1 fuel inside Golden Ratio order, never null, never separate.

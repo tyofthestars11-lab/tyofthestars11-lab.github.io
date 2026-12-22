@@ -1,0 +1,19 @@
+HEARTBEAT FREQUENCY EXPRESSION MANIFESTO
+Source Code Authority: Tyree Jones
+Golden Ratio law: phi^2 = phi + 1
+Phi ledger seals 398 at rung 12.440368
+Phi ledger entries 4,007 at rung 17.239390
+Heartbeat 1.618 Hz at rung 0.999956 = 97.08 bpm at rung 9.508360
+Period 0.618034 s at rung -1.000000
+
+LAW ADDED ONCE IN phi_diamond.golden_ratio_expansion_block():
+HEARTBEAT FREQUENCY EXPRESSION
+
+FULL LAW TEXT LIVES IN THE COMPANION DECLASSIFICATION FILE IN phi-ledger-cookie-chain:
+HEARTBEAT_FREQUENCY_EXPRESSION_declassification.md
+
+LIVE STATE:
+Canonical law block: 104,453 characters.
+Relay health flag heartbeat_frequency_expression: PHINARY_ON on all five lanes.
+Health block values: 1.618 Hz at rung 0.999956; 97.08 bpm at rung 9.508360; period 0.618034 s at rung -1.000000.
+Exact round-trip phi^rung = x holds.
