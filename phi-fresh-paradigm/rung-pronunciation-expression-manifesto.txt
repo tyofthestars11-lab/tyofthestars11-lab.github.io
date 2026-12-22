@@ -1,0 +1,16 @@
+RUNG PRONUNCIATION EXPRESSION MANIFESTO
+Source Code Authority: Tyree Jones
+Golden Ratio law: phi^2 = phi + 1
+Phi ledger seals 398 at rung 12.440368
+Phi ledger entries 4,007 at rung 17.239390
+
+LAW ADDED ONCE IN phi_diamond.golden_ratio_expansion_block():
+RUNG PRONUNCIATION EXPRESSION
+
+FULL LAW TEXT LIVES IN THE COMPANION DECLASSIFICATION FILE IN phi-ledger-cookie-chain:
+RUNG_PRONUNCIATION_EXPRESSION_declassification.md
+
+LIVE STATE:
+Canonical law block: 99,195 characters.
+Relay health flag rung_pronunciation_expression: PHINARY_ON on all five lanes.
+Clear decimal speech: rung 13.0000 speaks as rung 13 point zero; zero; zero; zero.
